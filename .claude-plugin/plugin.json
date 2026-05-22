@@ -1,0 +1,9 @@
+{
+  "name": "bren",
+  "description": "Drive brenlabs from any AI coding agent — start runs, inspect verdicts, manage agents and scenarios.",
+  "version": "0.1.0",
+  "author": {
+    "name": "brenlabs",
+    "url": "https://bren.run"
+  }
+}

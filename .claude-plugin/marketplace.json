@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/anthropics/claude-code/main/schemas/claude-plugin-marketplace.json",
+  "owner": {
+    "name": "brenlabs",
+    "url": "https://bren.run"
+  },
+  "plugins": [
+    {
+      "name": "bren",
+      "source": ".",
+      "description": "Drive brenlabs from any AI coding agent — start runs, inspect verdicts, manage agents and scenarios."
+    }
+  ]
+}
