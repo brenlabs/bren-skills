@@ -54,6 +54,22 @@ The skills cover the run lifecycle and the entity CRUD surface. The
 commands (Claude Code only) wrap the most common flows behind one-line
 slash invocations.
 
+## Pair with bren-mcp for typed tools
+
+If you want the model to drive brenlabs through structured tool calls
+(instead of constructing curl commands in `Bash`), also register the
+`bren-mcp` server:
+
+```bash
+claude mcp add --scope user --transport http bren https://api.bren.run/mcp \
+  --header "Authorization: Bearer $BREN_API_TOKEN" \
+  --header "X-Org-Id: $BREN_ORG"
+```
+
+This is independent of the plugin install — see
+[install/claude-code.md](install/claude-code.md) for why we don't bundle
+the MCP declaration in `plugin.json`.
+
 ## Compatibility
 
 This repo follows Anthropic's [Claude Code plugin
